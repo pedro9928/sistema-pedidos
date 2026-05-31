@@ -19,11 +19,13 @@ const Pedidos = () => {
     }, [])
 
     return (
-        <div>
-            <h1>Pedidos</h1>
-            {pedidos.map((pedido) => (
-                <CardPedido key={pedido.id} pedido={pedido} recarregar={recarregar}/>
-            ))}
+        <div className='min-h-screen bg-gray-100 p-8'>
+            <h1 className='text-3xl font-bold text-gray-800 mb-6'>Pedidos</h1>
+            <div className='grid grid-cols-1 gap-4'>
+                {pedidos.map((pedido) => (
+                    <CardPedido key={pedido.id} pedido={pedido} recarregar={recarregar}/>
+                ))}
+            </div>
         </div>
     )
 }
